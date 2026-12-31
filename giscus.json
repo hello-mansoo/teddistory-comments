@@ -1,5 +1,5 @@
 {
-  "origins": ["https://blog.teddy-kim.com"],
+  "origins": ["https://blog.teddy-kim.com", "https://dev-blog.teddy-kim.com"],
   "originsRegex": ["^http://localhost:[0-9]+$", "^https://teddistory-blog[a-z0-9-]*\\.vercel\\.app$"],
   "defaultCommentOrder": "oldest"
 }
